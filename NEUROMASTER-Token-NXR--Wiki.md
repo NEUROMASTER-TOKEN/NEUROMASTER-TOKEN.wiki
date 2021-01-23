@@ -6,7 +6,14 @@ Blockchain payments Safe, Secure, No 3rd Party, No extra fees. Unique Capacitor 
 
 NEUROMASTER® is a registered trademark 
 
+# [Permissions]
+  Commercial use
+  Modification
+  Distribution
+  Patent use
+  Private use
 
+***
 
 # HOW TO CLAIM? [NXR] TOKENS
 
