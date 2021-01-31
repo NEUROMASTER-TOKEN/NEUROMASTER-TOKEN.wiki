@@ -1,19 +1,41 @@
 # NEUROMASTER® TOKEN  ~> 
 
-Harnessing NEURO [WAVES] Energy ❤️
+Harnessing NEURO [WAVES] Energy ❤️ Use for free waves trading and transaction fees
+
+***
+NOTE: We are behind with Faucet Payments. Please check again in 48hrs processing 2000 200 and 10 NXR Token Claims.  
+Every Wallet that applied will be paid. Random BONUSES Like Always. An email will appear on
+this page for support on missing $2500 Claims e.g. 20 $2500 NXR Claims in 2019. Approx ~$0.08 USD Per [NXR] Token. 
+***
+
+- Step Into the Future [NXT] Application Cases https://wavesenterprise.com/use-cases/category/all
+
+***
+
+- Unstoppable - Immutable and verifiable One truth - Unchanged Data Publishing - Proof of Authorship 
+
+- Copyrighted item in a public decentralized registry - Customizable distributed treasury and cash management 
+
+- Cross-border payments - Authenticity and integrity of products - Mass Direct Payments - Exchange for other currency's
+
+- Funding/Donation Collection - Asset Accumliation and Rewards - corporate votes and referendums
+
+***
+
 
 Blockchain payments Safe, Secure, No 3rd Party, No extra fees. Unique Capacitor Energey Reward System ~100000000 XOhm
 
+Product authenticity e.g. File Verification, Point of Sale, Fundraising  https://wavesenterprise.com/use-cases/product-authenticity
+
+- # Build consumer trust in a product, it is vital to provide the tools for verifying its authenticity
+
 NEUROMASTER® is a registered trademark 
 
-# [Permissions]
-  Commercial use
-  Modification
-  Distribution
-  Patent use
-  Private use
+- Waves Enterprise Blockchain Applications https://wavesenterprise.com/use-cases/category/all *****
 
-***
+- Exchange Crypto Currency e.g Waves to Bitcoin https://exchange.neuromaster.io/ 
+
+- Waves Exchange Referal Link https://waves.exchange?ref=3PKNyXRHnRE1V6MhE2HD4CCcBQcwxtfWpgH
 
 # HOW TO CLAIM? [NXR] TOKENS
 
@@ -34,6 +56,8 @@ Send and receive blockchain payments to NEUROMASTER® / WAVES in minutes across 
 
 Health industry Contracted Funding Tools [eg Cystic Fibrosis Developments] 65Roses
 
+***
+- Original Git Development Community https://github.com/neuromaster (Soon to be intergrated)
 --- 
 ***
 Wavesclaim Widget Ticker NXR Token
@@ -61,6 +85,9 @@ USDN staking functionality
 An estimated annual yield can range from 8% to 15%, depending on market conditions and the exchange rate of WAVES.
 
 NSBT/NEUROMASTER Utility token for the Neutrino system designed to ensure the stability of reserves on the Neutrino smart contract.
+
+# Anchoring
+- A reference data storage service that provides data security by publishing from a private blockchain to the mainnet.
 
 Interchain DeFi via Gravity (coming Very soon) 
 
@@ -90,9 +117,9 @@ Interchain DeFi via Gravity (coming Very soon)
 
 ***
 ***
-
+- Fastest Dice Fee Recovery Pool - https://slicer.fun/luckyneurodice
 ***
-
+***
 
 
 Text Contract Agreements using #MATRIX Crypto Development
@@ -108,19 +135,25 @@ Register Original Multimedia Files (EnCaSe) File Encryption
 
 #CryptoMusic Demo Sound File #NEUROMASTER © 2021 o! 🎶 
 
-[WARNING]
-May Cause Overwhelming Feelings
-of Great pleasure and Happiness.
+# BASS Token - Audio Bridge Defi Swap - https://github.com/nxrtoken/BASS
+
+# [WARNING]
+  May Cause Overwhelming Feelings
+  of Great pleasure and Happiness.
+  
+  
 
 - Improve your long term memory.
 
-Long Term Memory https://audius.co/neuromaster/neuromaster-ltm-isochronic-isolated-biohacking-sound-waves-218182
+- Long Term Memory https://audius.co/neuromaster/neuromaster-ltm-isochronic-isolated-biohacking-sound-waves-218182
 
 - Experience pleasure or excitement and intense feelings of well-being and happiness. 
 
-Euphoria https://audius.co/neuromaster/neuromaster-isochronic-ephoric-free-biohack-225543
+- Euphoria https://audius.co/neuromaster/neuromaster-isochronic-ephoric-free-biohack-225543
 
-Extra Demo Branding https://audius.co/neuromaster/neuromaster-super-hashtags-ai-speaks-229806
+- Extra Demo Branding https://audius.co/neuromaster/neuromaster-super-hashtags-ai-speaks-229806
+
+- Already Valued Music Token/Asset
 
 ***
 
@@ -130,6 +163,7 @@ Free NXR Tokens https://wavesclaim.com/faucets/3nRvcGfvGmjmZZA1zNRB6pZsurc97g1zx
 
 - NXR Digital Asset ID: 3nRvcGfvGmjmZZA1zNRB6pZsurc97g1zx2Kp5RF2jrTo - GNU General Public License v3.0
 
+- Join us > CryptMusic enthusiast bros/babes, hardcore tech geeks and CEOs Supporting Music Publishing Rights. TBD.. Create Group
 
 ***
 
@@ -165,9 +199,7 @@ You can claim multiple tokens on the Faucets page.
 - Click Button "Claim"
 - You receive the tokens in your wallet after claiming a faucet 10 times
 
-
 ****
-
 
 # PROFIT STAKING ~17%
 
@@ -194,11 +226,7 @@ Must use this waves wallet address = 3P8udu4KVEAw2Dd1Snif8VVcLSKoji15JTU
 5 Confirmations needed till balance shows up or withdrawal (5-15 Minutes)
 Current Staking Balance: 2443.109404100 Gatherer
 
-
-
 ****
-
-
 
 Claim Free Digital Asset Directly
 # NEUROMASTER® Faucet
@@ -376,10 +404,12 @@ with cystic fibrosis to pronounce the name of their disease.
 
 65 Roses® is a registered trademark of the Cystic Fibrosis Foundation.
 
+https://wavesenterprise.com/use-cases/patient-data
+
+https://wavesenterprise.com/use-cases/category/all
 ***
-***
 
+A single version of «the truth» for all participants
 
-
-
-
+**
+- Swap Waves https://swop.fi
