@@ -1,6 +1,20 @@
 # NEUROMASTER® TOKEN  ~> 
 
-Harnessing NEURO [WAVES] Energy ❤️ Use for free waves trading and transaction fees
+- Not Re-issuable
+
+- Harnessing NEURO [WAVES] Energy ❤️ Use for free waves trading and transaction fees
+
+- UPDATE - WAVES token has been ported to Ethereum [ETH] #unspoppable - neuromaster.crypto
+
+- Waves Exchange and Wallet https://waves.exchange?ref=3PKNyXRHnRE1V6MhE2HD4CCcBQcwxtfWpgH
+
+# 7 Day Trade Breakdown
+
+- 7DAYS https://github.com/NEUROMASTER-TOKEN/NEUROMASTER-TOKEN-website/blob/main/7DayTradeStats.txt
+
+
+Waves (WAVES), a blockchain-based platform for developing enterprise-grade applications, 
+will be issuing an ERC-20 compliant token as part of its collaboration with the Ethereum (ETH) network
 
 ***
 NOTE: We are behind with Faucet Payments. Please check again in 48hrs processing 2000 200 and 10 NXR Token Claims.  
